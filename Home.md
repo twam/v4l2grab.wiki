@@ -1,1 +1,2 @@
-Welcome to the v4l2grab wiki!
+* [Installation](Installation)
+* [Compatible Devices](Compatible Devices)
