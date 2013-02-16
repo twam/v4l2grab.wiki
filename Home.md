@@ -1,2 +1,2 @@
-* [Installation](Installation)
-* [Compatible Devices](Compatible Devices)
+* [[Installation]]
+* [[Compatible Devices]]
