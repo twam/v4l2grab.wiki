@@ -1,7 +1,13 @@
-1. Install the required libraries (libv4l and libjpeg)  
-   Ubuntu/Debian: `apt-get install libjpeg8-dev libv4l-dev`  
+1. Install the required libraries (libv4l and libjpeg) and autotools  
+   Ubuntu/Debian: `apt-get install libjpeg8-dev libv4l-dev autotools`  
    Gentoo: `emerge -va libjpeg-turbo libv4l`
 2. Clone the repository  
    `git clone https://github.com/twam/v4l2grab.git`
-3. Compile  
-   `cd v4l2grab; make`
+3. Go into directory  
+   `cd v4l2grab`  
+4. Creating autotools files  
+   `./autogen.sh`  
+5. Run configure  
+   `./configure`  
+6. Run make  
+   `./make`
