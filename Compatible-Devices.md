@@ -3,3 +3,4 @@ Device | VID:PID | Support | Version | Comment
 Sony Corp. | 1415:2000 | ✓ | ≥ 0.6 | Playstation 3 EyeToy
 Sony Corp. | 054c:0155 | ✓ | ≥ 0.4 | Playstation 2 EyeToy
 Logitech, Inc. QuickCam Pro 9000 | 046d:0990  | ✓ | ≥ 0.1 |
+Microdia Webcam | 0c45:6409 | ✓ | ≥ 0.2 |
