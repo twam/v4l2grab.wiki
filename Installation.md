@@ -11,5 +11,5 @@
    `./configure`  
 6. Run make  
    `make`
-7. Run make install
+7. Run make install    
    `sudo make install`
