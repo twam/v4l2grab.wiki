@@ -10,4 +10,6 @@
 5. Run configure  
    `./configure`  
 6. Run make  
-   `./make`
+   `make`
+7. Run make install
+   `sudo make install`
