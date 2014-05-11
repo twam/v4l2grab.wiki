@@ -7,5 +7,4 @@ Microdia Webcam | 0c45:6409 | ✓ | ≥ 0.2 |
 Importek Webcam | 10f1:1a34 | ✓ | ≥ 0.2 | Toshiba Laptop Inbuilt Webcam
 Logitech, Inc. WebCam Pro 9000 | 046d:0809  | ✓ | ≥ 0.1 |
 Logitech, Inc. Labtec Webcam Pro | 046d:08a2 | ✓ | ≥ ? |
-Logitech, Inc. c920
 RadiumBoards HD Camera Cape for Beaglebone Black | | ✓ | ≥ ? |
