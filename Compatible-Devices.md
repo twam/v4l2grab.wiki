@@ -10,3 +10,4 @@ Logitech, Inc. Labtec Webcam Pro | 046d:08a2 | ✓ | ≥ ? |
 Logitech, Inc. Logitech HD Pro Webcam C920 | 046d:082D | ✓ | ? | Used with BeagleBone Black
 RadiumBoards HD Camera Cape for Beaglebone Black | | ✓ | ≥ ? |
 Raspberry pi+TV Capture eMPIA chip |eb1a:2861 | ✓ | 0.3 | eyefish Camera connected to component
+Logitech, Inc. C615 | 046d:082c | ✓ | ? | On Raspberry Pi Model B, width: 1600, height: 896
