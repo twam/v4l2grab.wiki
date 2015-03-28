@@ -12,3 +12,4 @@ RadiumBoards HD Camera Cape for Beaglebone Black | | ✓ | ≥ ? |
 Raspberry pi+TV Capture eMPIA chip |eb1a:2861 | ✓ | 0.3 | eyefish Camera connected to component
 Logitech, Inc. C615 | 046d:082c | ✓ | ? | On Raspberry Pi Model B, width: 1600, height: 896
 Kinect XBOX360 | 045e:02ae | ✓ | 0.4.1-8-gbb43589 | On Raspberry Pi 2, with librekinect
+Logitech C310 | |✓| 0.4.1-8-gbb43589 | On linux mint 17
