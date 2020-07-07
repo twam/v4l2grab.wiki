@@ -16,3 +16,6 @@ Kinect XBOX360 | 045e:02ae | ✓ | 0.4.1-8-gbb43589 | On Raspberry Pi 2, with li
 Logitech C310 | |✓| 0.4.1-8-gbb43589 | On linux mint 17
 Logitech C270 | |✓| ? | On BeagleBone Black, Arch Linux ARM
 OV5640 (CAM500B) | |✓| | On NanoPi Air with Armbian 5.30
+Microdia Webcam | 0c45:6409 | ✓ | ≥ 0.2 |
+Logitech, Inc. Webcam C170 | 046d:082b | ✓ | ≥ 0.4.1 | x64, Ubuntu 18.04
+Logitech, Inc. B525 HD Webcam | 046d:0836 | ✓ | ≥ 0.4.1 | x64, Ubuntu 18.04
