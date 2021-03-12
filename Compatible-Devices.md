@@ -19,3 +19,4 @@ OV5640 (CAM500B) | |✓| | On NanoPi Air with Armbian 5.30
 Microdia Webcam | 0c45:6409 | ✓ | ≥ 0.2 |
 Logitech, Inc. Webcam C170 | 046d:082b | ✓ | ≥ 0.4.1 | x64, Ubuntu 18.04
 Logitech, Inc. B525 HD Webcam | 046d:0836 | ✓ | ≥ 0.4.1 | x64, Ubuntu 18.04
+(Chinese Generic) USB3.0 HD Video Capture | eba4:7588 | ✓ | 0.4.1-19-gf8d8844 | x64, Ubuntu 20.10
