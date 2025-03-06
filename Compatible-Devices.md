@@ -20,3 +20,4 @@ Microdia Webcam | 0c45:6409 | ✓ | ≥ 0.2 |
 Logitech, Inc. Webcam C170 | 046d:082b | ✓ | ≥ 0.4.1 | x64, Ubuntu 18.04
 Logitech, Inc. B525 HD Webcam | 046d:0836 | ✓ | ≥ 0.4.1 | x64, Ubuntu 18.04
 (Chinese Generic) USB3.0 HD Video Capture | eba4:7588 | ✓ | 0.4.1-19-gf8d8844 | x64, Ubuntu 20.10
+Sunplus Innovation Technology Inc. GG WebCam K30 | 1bcf:2cb4 | ✓ | ≥ 0.4.1 | arm64, Ubuntu 24.10 (Kernel: Linux 6.12.17)
